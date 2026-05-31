@@ -1,0 +1,290 @@
+﻿<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-lang="zh" class="active">个人主页</title>
+  <title data-lang="en">Personal Homepage</title>
+  <meta name="description" content="Welcome to my personal homepage." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Melody</a>
+      <ul class="nav-links">
+        <li><a href="#hero" data-lang="zh" class="active">首页</a><a href="#hero" data-lang="en">Home</a></li>
+        <li><a href="#about" data-lang="zh" class="active">关于</a><a href="#about" data-lang="en">About</a></li>
+        <li><a href="#skills" data-lang="zh" class="active">技能</a><a href="#skills" data-lang="en">Skills</a></li>
+        <li><a href="#projects" data-lang="zh" class="active">项目</a><a href="#projects" data-lang="en">Projects</a></li>
+        <li><a href="#blog" data-lang="zh" class="active">博客</a><a href="#blog" data-lang="en">Blog</a></li>
+        <li><a href="#gallery" data-lang="zh" class="active">画廊</a><a href="#gallery" data-lang="en">Gallery</a></li>
+        <li><a href="#contact" data-lang="zh" class="active">联系</a><a href="#contact" data-lang="en">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="lang-btn" title="Switch language">EN</button>
+        <button class="theme-btn" title="Toggle theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="menu-toggle" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-fb img-placeholder img-wrap">
+      <img src="https://picsum.photos/seed/golden-hour-path/2048/1152" alt="" loading="eager" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content fade-up">
+      <div class="hero-avatar hero-avatar-fb img-placeholder img-wrap" style="margin:0 auto 2rem">
+        <img src="https://picsum.photos/seed/warm-mountain/400/400" alt="Avatar" loading="eager" />
+      </div>
+      <h1 class="hero-name">Melody</h1>
+      <p class="hero-tagline" data-lang="zh" class="active">
+        设计师 · 开发者 · 生活记录者<br />
+        用代码编织想法，用镜头捕捉光影
+      </p>
+      <p class="hero-tagline" data-lang="en">
+        Designer · Developer · Storyteller<br />
+        Weaving ideas with code, capturing light with a lens
+      </p>
+    </div>
+    <div class="hero-scroll">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="section-inner about-grid">
+      <div class="about-text fade-left">
+        <span class="section-label" data-lang="zh" class="active">关于我</span>
+        <span class="section-label" data-lang="en">About</span>
+        <h2 class="section-title" data-lang="zh" class="active">在代码与生活之间，寻找平衡的节奏</h2>
+        <h2 class="section-title" data-lang="en">Finding rhythm between code and life</h2>
+        <p data-lang="zh" class="active">
+          你好，我是一名全栈开发者，热爱优雅的代码和简洁的设计。
+          工作之余，我喜欢用相机记录日常的光影，在书中寻找思想的共鸣，
+          偶尔也写一些关于技术和生活的随笔。
+        </p>
+        <p data-lang="zh" class="active">
+          我相信好的产品来自于对细节的执着和对用户的理解。
+          无论是前端交互、后端架构，还是一个按钮的圆角半径，都值得认真对待。
+        </p>
+        <p data-lang="en">
+          Hi, I am a full-stack developer who loves elegant code and clean design.
+          Outside work, I capture everyday light with my camera, find resonance in books,
+          and occasionally write essays on technology and life.
+        </p>
+        <p data-lang="en">
+          I believe great products come from attention to detail and empathy for users.
+          Whether it is frontend interactions, backend architecture, or a button border-radius — everything deserves care.
+        </p>
+      </div>
+      <div class="about-image about-img-fb img-placeholder img-wrap fade-right">
+        <img src="https://picsum.photos/seed/woman-creative/600/800" alt="About" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="section-inner">
+      <span class="section-label" data-lang="zh" class="active">技能</span>
+      <span class="section-label" data-lang="en">Skills</span>
+      <h2 class="section-title fade-up" data-lang="zh" class="active">工具箱里的日常</h2>
+      <h2 class="section-title fade-up" data-lang="en">Everyday toolkit</h2>
+      <ul class="skills-tags stagger">
+        <li class="skill-tag fade-up" style="--i:0">HTML / CSS</li>
+        <li class="skill-tag fade-up" style="--i:1">JavaScript</li>
+        <li class="skill-tag fade-up" style="--i:2">TypeScript</li>
+        <li class="skill-tag fade-up" style="--i:3">React</li>
+        <li class="skill-tag fade-up" style="--i:4">Node.js</li>
+        <li class="skill-tag fade-up" style="--i:5">Python</li>
+        <li class="skill-tag fade-up" style="--i:6">SQL</li>
+        <li class="skill-tag fade-up" style="--i:7">Figma</li>
+        <li class="skill-tag fade-up" style="--i:8">Git</li>
+        <li class="skill-tag fade-up" style="--i:9">Docker</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <span class="section-label" data-lang="zh" class="active">项目作品</span>
+      <span class="section-label" data-lang="en">Projects</span>
+      <h2 class="section-title fade-up" data-lang="zh" class="active">把想法变成现实</h2>
+      <h2 class="section-title fade-up" data-lang="en">Turning ideas into reality</h2>
+      <div class="projects-grid stagger">
+        <div class="project-card fade-left" style="--i:0">
+          <div class="project-image img-wrap project-1-fb img-placeholder">
+            <img src="https://picsum.photos/seed/developer-desk/800/533" alt="Project 1" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <h3 data-lang="zh" class="active">响应式仪表盘</h3>
+            <h3 data-lang="en">Responsive Dashboard</h3>
+            <p data-lang="zh" class="active">一个使用 React + TypeScript 构建的数据仪表盘，支持暗色模式和自定义组件。</p>
+            <p data-lang="en">A data dashboard built with React + TypeScript, featuring dark mode and custom components.</p>
+            <a class="project-link" href="#" data-lang="zh" class="active">查看项目 →</a>
+            <a class="project-link" href="#" data-lang="en">View Project →</a>
+          </div>
+        </div>
+        <div class="project-card fade-up" style="--i:1">
+          <div class="project-image img-wrap project-2-fb img-placeholder">
+            <img src="https://picsum.photos/seed/design-studio/800/533" alt="Project 2" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <h3 data-lang="zh" class="active">创意工作室品牌</h3>
+            <h3 data-lang="en">Creative Studio Brand</h3>
+            <p data-lang="zh" class="active">为一家独立创意工作室设计全套品牌视觉系统，从 Logo 到官网。</p>
+            <p data-lang="en">A complete brand identity for an indie creative studio, from logo to website.</p>
+            <a class="project-link" href="#" data-lang="zh" class="active">查看项目 →</a>
+            <a class="project-link" href="#" data-lang="en">View Project →</a>
+          </div>
+        </div>
+        <div class="project-card fade-right" style="--i:2">
+          <div class="project-image img-wrap project-3-fb img-placeholder">
+            <img src="https://picsum.photos/seed/data-chart/800/533" alt="Project 3" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <h3 data-lang="zh" class="active">数据可视化工具</h3>
+            <h3 data-lang="en">Data Visualization Tool</h3>
+            <p data-lang="zh" class="active">基于 D3.js 的交互式数据可视化工具，让复杂数据变得一目了然。</p>
+            <p data-lang="en">An interactive data visualization tool based on D3.js, making complex data clear at a glance.</p>
+            <a class="project-link" href="#" data-lang="zh" class="active">查看项目 →</a>
+            <a class="project-link" href="#" data-lang="en">View Project →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog" class="section">
+    <div class="section-inner">
+      <span class="section-label" data-lang="zh" class="active">博客</span>
+      <span class="section-label" data-lang="en">Blog</span>
+      <h2 class="section-title fade-up" data-lang="zh" class="active">写下一些思考和记录</h2>
+      <h2 class="section-title fade-up" data-lang="en">Thoughts and notes</h2>
+      <div class="blog-grid stagger">
+        <div class="blog-card fade-left" style="--i:0">
+          <div class="blog-image img-wrap blog-1-fb img-placeholder">
+            <img src="https://picsum.photos/seed/book-coffee/800/533" alt="Blog 1" loading="lazy" />
+          </div>
+          <div class="blog-body">
+            <span class="blog-date">2026-05-15</span>
+            <h3 data-lang="zh" class="active">阅读与思考</h3>
+            <h3 data-lang="en">Reading & Thinking</h3>
+            <p class="blog-excerpt" data-lang="zh" class="active">最近读了几本关于设计哲学的书，重新思考了"好设计"的定义——它不止于视觉，而是一种解决问题的态度。</p>
+            <p class="blog-excerpt" data-lang="en">Recently read a few books on design philosophy, rethinking what "good design" means — it is beyond visuals, an attitude of problem-solving.</p>
+          </div>
+        </div>
+        <div class="blog-card fade-up" style="--i:1">
+          <div class="blog-image img-wrap blog-2-fb img-placeholder">
+            <img src="https://picsum.photos/seed/woman-travel/800/533" alt="Blog 2" loading="lazy" />
+          </div>
+          <div class="blog-body">
+            <span class="blog-date">2026-04-28</span>
+            <h3 data-lang="zh" class="active">旅途随笔</h3>
+            <h3 data-lang="en">Travel Notes</h3>
+            <p class="blog-excerpt" data-lang="zh" class="active">趁着春天的小尾巴去了一趟山里，黄昏的光从树缝里落下来，安静得让人忘了时间。</p>
+            <p class="blog-excerpt" data-lang="en">Chased the tail of spring into the mountains — dusk light filtering through trees, so quiet time stood still.</p>
+          </div>
+        </div>
+        <div class="blog-card fade-right" style="--i:2">
+          <div class="blog-image img-wrap blog-3-fb img-placeholder">
+            <img src="https://picsum.photos/seed/desk-plant/800/533" alt="Blog 3" loading="lazy" />
+          </div>
+          <div class="blog-body">
+            <span class="blog-date">2026-04-10</span>
+            <h3 data-lang="zh" class="active">日常记录</h3>
+            <h3 data-lang="en">Daily Log</h3>
+            <p class="blog-excerpt" data-lang="zh" class="active">一张好桌子、一盏暖灯、一盆绿植——工作空间的温度，在于那些被认真对待的细节。</p>
+            <p class="blog-excerpt" data-lang="en">A good desk, a warm lamp, a potted plant — the warmth of a workspace lies in the details we care about.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section">
+    <div class="section-inner">
+      <span class="section-label" data-lang="zh" class="active">摄影画廊</span>
+      <span class="section-label" data-lang="en">Gallery</span>
+      <h2 class="section-title fade-up" data-lang="zh" class="active">用镜头收集世界的光</h2>
+      <h2 class="section-title fade-up" data-lang="en">Collecting the light of the world through a lens</h2>
+      <div class="gallery-grid stagger">
+        <div class="gallery-item fade-up img-wrap gallery-1-fb img-placeholder" style="--i:0">
+          <img src="https://picsum.photos/seed/woman-coffee/800/1066" alt="City at dusk" loading="lazy" />
+        </div>
+        <div class="gallery-item fade-up img-wrap gallery-2-fb img-placeholder" style="--i:1">
+          <img src="https://picsum.photos/seed/people-walking/800/533" alt="Misty lake" loading="lazy" />
+        </div>
+        <div class="gallery-item fade-up img-wrap gallery-3-fb img-placeholder" style="--i:2">
+          <img src="https://picsum.photos/seed/person-reading/1066/800" alt="Old bookstore" loading="lazy" />
+        </div>
+        <div class="gallery-item fade-up img-wrap gallery-4-fb img-placeholder" style="--i:3">
+          <img src="https://picsum.photos/seed/woman-portrait/800/1066" alt="Warm lights" loading="lazy" />
+        </div>
+        <div class="gallery-item fade-up img-wrap gallery-5-fb img-placeholder" style="--i:4">
+          <img src="https://picsum.photos/seed/couple-autumn/800/1066" alt="Autumn forest" loading="lazy" />
+        </div>
+        <div class="gallery-item fade-up img-wrap gallery-6-fb img-placeholder" style="--i:5">
+          <img src="https://picsum.photos/seed/man-sunset/1066/800" alt="Sunset tree" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact">
+    <div class="section-inner">
+      <span class="section-label" data-lang="zh" class="active">联系方式</span>
+      <span class="section-label" data-lang="en">Contact</span>
+      <h2 class="section-title fade-up" data-lang="zh" class="active">很高兴认识你</h2>
+      <h2 class="section-title fade-up" data-lang="en">Nice to meet you</h2>
+      <p class="contact-text fade-up" data-lang="zh" class="active">
+        如果你对我的作品感兴趣，或者只是想打个招呼，<br />欢迎通过以下方式联系我。
+      </p>
+      <p class="contact-text fade-up" data-lang="en">
+        If you are interested in my work or just want to say hi,<br />feel free to reach out.
+      </p>
+      <div class="contact-links fade-up stagger">
+        <a class="contact-link" href="https://github.com" target="_blank" rel="noopener" style="--i:0">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a class="contact-link" href="mailto:123456@outlook.com" style="--i:0.5">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          123456@outlook.com
+        </a>
+        <a class="contact-link" href="https://twitter.com" target="_blank" rel="noopener" style="--i:1">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          Twitter / X
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-text" data-lang="zh" class="active">&copy; 2026 Melody. 用心构建，安静生长。</p>
+    <p class="footer-text" data-lang="en">&copy; 2026 Melody. Built with care, growing quietly.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
